@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mary Hart Shepherd</title>
+
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #666;
+  --border: #cfcfcf;
+}
+
+body.dark {
+  --bg: #0f0f0f;
+  --fg: #f2f2f2;
+  --muted: #999;
+  --border: #444;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 320px 1fr 320px;
+  gap: 24px;
+  padding: 24px;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-card {
+  text-align: center;
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+
+.profile-card img {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  text-transform: lowercase;
+}
+
+h2 {
+  margin: 4px 0;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.bio {
+  border: 1px solid var(--border);
+  padding: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.source {
+  margin-top: 8px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.center img {
+  width: 100%;
+  border: 1px solid var(--border);
+}
+
+.snippet {
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--border);
+  padding: 10px;
+  font-size: 12px;
+}
+
+.snippet img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.text-block {
+  border: 1px solid var(--border);
+  padding: 14px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+<header class="topbar">
+  <span>profile</span>
+  <button class="theme-toggle" onclick="toggleTheme()">◐</button>
+</header>
+
+<main class="container">
+  <aside class="left">
+    <div class="profile-card">
+      <img src="https://via.placeholder.com/260x320">
+      <h1>mary</h1>
+      <h2>HART SHEPHERD</h2>
+      <span class="tag">EPHEMERAL</span>
+    </div>
+
+    <div class="bio">
+      <p>
+        Mary Hart Shepherd is a quiet and caring nurse who resides in the
+        warren-like lodgings for women only of Mrs. Betsy Bickerby and works
+        at <em>Saint Thomas' Hospital</em> in London, where she has remained
+        on the night shift since the vanishing of her friend and fellow nurse,
+        Eleanor Cole.
+      </p>
+      <p class="source">— Vampyr (2018) inspired character</p>
+    </div>
+
+    <div class="actions">
+      <button>ADICIONAR</button>
+      <button>REMOVER</button>
+    </div>
+  </aside>
+
+  <section class="center">
+    <img src="https://via.placeholder.com/600x800">
+  </section>
+
+  <aside class="right">
+    <div class="snippet">
+      <img src="https://via.placeholder.com/80">
+      <p>“So turn your head low away, and let the darkness keep its own counsel.”</p>
+    </div>
+
+    <div class="text-block">
+      <span class="tag">IN ANGEL SKIN</span>
+      <p>
+        Silence followed Mary like a second uniform. In the hospital’s long
+        corridors, it learned her footsteps, her pauses, her restraint.
+      </p>
+    </div>
+
+    <div class="snippet">
+      <img src="https://via.placeholder.com/80">
+      <p>“A shot rings out, but no one claims it.”</p>
+    </div>
+  </aside>
+</main>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+}
+</script>
+</body>
+</html>
